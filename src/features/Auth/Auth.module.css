@@ -1,0 +1,126 @@
+.auth_modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.auth_modal__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.auth_modal__content {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 400px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.auth_modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.auth_modal__title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.auth_modal__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  color: #7f8c8d;
+  transition: color 0.3s;
+}
+
+.auth_modal__close:hover {
+  color: #2c3e50;
+}
+
+.auth__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth__field {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #34495e;
+  margin-bottom: 8px;
+}
+
+.auth__input {
+  padding: 12px 15px;
+  border: 2px solid #ecf0f1;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #2c3e50;
+  background-color: #ffffff;
+  transition: border-color 0.3s;
+  outline: none;
+}
+
+.auth__input:focus {
+  border-color: #2c3e50;
+}
+
+.auth__submit {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.auth__submit:hover {
+  background-color: #2c3e50;
+}
+
+.auth__toggle {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.auth__toggle_button {
+  background: none;
+  border: none;
+  color: #2c3e50;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 5px;
+  transition: color 0.3s;
+}
+
+.auth__toggle_button:hover {
+  color: #2c3e50;
+}
